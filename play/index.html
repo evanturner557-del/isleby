@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://localreplyloop.goatcounter.com; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#F5F5F7">
+<title>Build your town · Isleby</title>
+<meta name="description" content="Build a tiny isometric town in your browser. Pick a tile, tap the map, share your town with a link.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script src="../assets/analytics.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="back" href="../"><img src="../assets/mark.svg" alt="" width="28" height="28">Isleby</a>
+  <div class="actions">
+    <button type="button" id="undo" class="ghost" disabled>Undo</button>
+    <button type="button" id="share" class="ghost">Copy link</button>
+    <button type="button" id="png" class="solid">Save image</button>
+  </div>
+</header>
+<main class="layout">
+  <section class="stage" aria-label="Your town">
+    <div class="board" id="board">
+      <canvas id="bg" width="1040" height="720" aria-label="Isometric town map. Tap a square to place the selected tile."></canvas>
+      <canvas id="fg" width="1040" height="720" aria-hidden="true"></canvas>
+    </div>
+    <p class="hint" id="hint">Pick a tile, then tap or drag across the map. Right-click or use Erase to clear a square.</p>
+  </section>
+  <aside class="palette" aria-label="Tiles">
+    <div class="palhead"><h1>Tiles</h1><button type="button" id="erase" class="ghost small">Erase</button><button type="button" id="clear" class="ghost small">New town</button></div>
+    <div class="tiles" id="tiles" role="listbox" aria-label="Choose a tile"></div>
+  </aside>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="White Dragon">
+<rect width="64" height="64" rx="15" fill="#0B1220"/>
+<path fill="#8FA3BD" d="M22 27 L6 17 L25 22.5 Z"/>
+<path fill="#FFFFFF" d="M13 51 L19 34 L14 30 L20 28.5 L12 9 L28 23 L38 22 L53 27 L56.5 31 L55 33 L45 34.2 L53.5 38.5 L52 40 L38 40.5 L30 52 Z"/>
+<path fill="#DCE6F2" d="M28 23 L38 22 L32 31 Z"/>
+<path fill="#B9C9DD" d="M19 34 L28 23 L32 31 L30 52 L13 51 Z" opacity=".6"/>
+<path fill="#0B1220" d="M44 33.6 L55 32.8 L45 34.3 Z" opacity=".35"/>
+<path fill="#0B1220" d="M37.6 26.4 L44.2 26.6 L38.8 28.9 Z"/>
+<path fill="#7DD3FC" d="M38.8 26.8 L42.8 26.9 L39.4 28.3 Z"/>
+<circle cx="52.2" cy="29.2" r=".9" fill="#0B1220"/>
+</svg>
