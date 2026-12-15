@@ -1,0 +1,6 @@
+/* Apple-style finish layer, app-safe variant (additive; no layout, type or control-size changes). Ev 15 Dec 2026 10:53 TRT: "Landing page and other pages need to Apple style web finish." */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+.btn:active,button:not([disabled]):active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation-duration:.01ms!important;scroll-behavior:auto!important}}
